@@ -1,4 +1,4 @@
-const TARGET_HOST = "geo-fs" + ".com";
+const TARGET_HOST = "www" + ".geo-fs.com";
 const TARGET_ORIGIN = "https://" + TARGET_HOST;
 
 const STRIP_HEADERS = [
