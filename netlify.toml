@@ -1,0 +1,5 @@
+[[edge_functions]]
+  path = "/*"
+  function = "proxy"[[edge_functions]]
+  path = "/*"
+  function = "proxy"
